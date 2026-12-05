@@ -1,0 +1,4 @@
+[
+{"notice": "Stroke medians derived from Make Me a Hanzi (github.com/skishore/makemeahanzi) via hanzi-writer-data 2.0.1, which extracted them from the AR PL KaitiM fonts by Arphic Technology. Modified on 2026-12-05 for Shodo: kept the stroke medians only, flipped them into a y-down 1000-unit box and simplified them (RDP, 2 units). Distributed under the Arphic Public License: see ARPHICPL.TXT."},
+{"c":"䍃","s":[[732,139,718,134,676,138,591,203,503,248],[473,295,528,333,545,361],[604,267,645,305,653,322],[780,219,802,251,688,385],[527,412,544,438,524,481,504,513,454,559],[556,479,621,476,744,444,786,445],[453,622,495,627,810,571,846,572,892,583],[626,498,654,520,659,560,654,730,638,755],[483,681,509,717,501,810,539,809,588,792,756,754,786,750,803,763],[800,640,829,670,830,841]],"r":[4,5,6,7,8,9]}
+]

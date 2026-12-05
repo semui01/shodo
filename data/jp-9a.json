@@ -1,0 +1,4 @@
+[
+{"notice": "Stroke centerlines derived from KanjiVG (kanjivg.tagaini.net), copyright Ulrich Apel, via @madcat/kanjivg 5.0.0. Modified on 2026-12-05 for Shodo: sampled the Bezier paths to points, scaled them into a 1000-unit box and simplified them (RDP, 3 units). Licensed under CC BY-SA 3.0: see KANJIVG-LICENSE.txt."},
+{"c":"𦥑","s":[[460,114,446,144,374,200,285,254,183,305],[163,312,172,330,177,361,227,853],[208,528,383,504,432,502],[235,824,448,808],[553,245,599,253,797,228,819,232,830,244,832,260,756,827],[545,496,580,502,791,483],[541,791,587,796,752,788]]}
+]
